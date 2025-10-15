@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 18 - Shift Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculator" id="calculator">
+    <div class="display">
+      <input type="text" id="display" readonly>
+    </div>
+
+    <div class="buttons basic-mode" id="buttons">
+      <!-- Top Row -->
+      <button class="btn" id="shift-btn">Shift</button>
+      <button class="btn clear">C</button>
+      <button class="btn del">DEL</button>
+      <button class="btn op" data-value="/">÷</button>
+
+      <!-- Second Row -->
+      <button class="btn" data-value="7">7</button>
+      <button class="btn" data-value="8">8</button>
+      <button class="btn" data-value="9">9</button>
+      <button class="btn op" data-value="*">×</button>
+
+      <!-- Third Row -->
+      <button class="btn" data-value="4">4</button>
+      <button class="btn" data-value="5">5</button>
+      <button class="btn" data-value="6">6</button>
+      <button class="btn op" data-value="-">−</button>
+
+      <!-- Fourth Row -->
+      <button class="btn" data-value="1">1</button>
+      <button class="btn" data-value="2">2</button>
+      <button class="btn" data-value="3">3</button>
+      <button class="btn op" data-value="+">+</button>
+
+      <!-- Fifth Row -->
+      <button class="btn" data-value="0">0</button>
+      <button class="btn" data-value=".">.</button>
+      <button class="btn equal">=</button>
+    </div>
+
+    <div class="buttons scientific-mode hidden" id="scientific">
+      <button class="btn sci" data-func="sin">sin</button>
+      <button class="btn sci" data-func="cos">cos</button>
+      <button class="btn sci" data-func="tan">tan</button>
+      <button class="btn sci" data-func="log">log</button>
+      <button class="btn sci" data-func="sqrt">√</button>
+      <button class="btn sci" data-func="pow">xⁿ</button>
+    </div>
+
+    <p class="hint">Press the <b>Shift</b> button to toggle scientific mode</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
